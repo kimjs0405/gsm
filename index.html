@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>개성미디어시스템</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="header-container">
+                <div class="header-contact">
+                    <span class="header-contact-text">방송설비, 시공문의</span>
+                    <span class="header-contact-tel">02-888-1060</span>
+                </div>
+
+                <a href="index.html" class="logo">
+                    <span class="logo-short">GSM</span>
+                    <span class="logo-full">GSM 개성미디어시스템</span>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html">홈</a></li>
+                        <li class="nav-item"><a href="about.html">소개</a></li>
+                        <li class="nav-item"><a href="service.html">서비스</a></li>
+                        <li class="nav-item"><a href="portfolio.html">포트폴리오</a></li>
+                        <li class="nav-item"><a href="free-board.html">커뮤니티</a></li>
+                        <li class="nav-item"><a href="contact.html">문의</a></li>
+                    </ul>
+                </nav>
+
+                <button class="menu-toggle" aria-label="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 메가 메뉴 -->
+        <div class="mega-menu">
+            <div class="mega-menu-container">
+                <div class="mega-menu-column">
+                    <h3>홈</h3>
+                    <ul>
+                        <li><a href="index.html">메인 페이지</a></li>
+                        <li><a href="#">새소식</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>소개</h3>
+                    <ul>
+                        <li><a href="about.html">회사 소개</a></li>
+                        <li><a href="#">연혁</a></li>
+                        <li><a href="#">오시는 길</a></li>
+                        <li><a href="#">인사말</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>서비스</h3>
+                    <ul>
+                        <li><a href="service.html">음향 시스템</a></li>
+                        <li><a href="#">영상 시스템</a></li>
+                        <li><a href="#">조명 시스템</a></li>
+                        <li><a href="#">무대 설비</a></li>
+                        <li><a href="#">컨설팅</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>포트폴리오</h3>
+                    <ul>
+                        <li><a href="portfolio.html">교회</a></li>
+                        <li><a href="#">공연장</a></li>
+                        <li><a href="#">학교</a></li>
+                        <li><a href="#">기업</a></li>
+                        <li><a href="#">기타</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>커뮤니티</h3>
+                    <ul>
+                        <li><a href="free-board.html">자유게시판</a></li>
+                        <li><a href="qna-board.html">질문게시판</a></li>
+                        <li><a href="notice-board.html">공지사항</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>문의</h3>
+                    <ul>
+                        <li><a href="contact.html">견적문의</a></li>
+                        <li><a href="#">자주 묻는 질문</a></li>
+                        <li><a href="#">1:1 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 슬라이드 이미지 섹션 -->
+    <section class="slider">
+        <div class="slider-container">
+            <div class="slide active">
+                <div class="slide-content">
+                    <h2>소리로 감동을 전하다</h2>
+                    <p>상상만하던 사운드, 이젠 개성이 합니다.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <div class="slide-content">
+                    <h2>목소리를 그대로 전달하다</h2>
+                    <p>당신의 목소리, 개성이 전달합니다.</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- 이전/다음 버튼 -->
+        <button class="slider-btn prev">&#10094;</button>
+        <button class="slider-btn next">&#10095;</button>
+        
+        <!-- 인디케이터 -->
+        <div class="slider-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+        </div>
+        
+        <!-- 스크롤 다운 -->
+        <div class="scroll-down">스크롤</div>
+    </section>
+
+    <!-- 퀵메뉴 바 -->
+    <section class="quick-menu-bar">
+        <div class="quick-menu-container">
+            <a href="service.html" class="quick-menu-item">
+                <span class="quick-icon">🔈</span>
+                <span class="quick-text">음향시스템</span>
+            </a>
+            <a href="service.html" class="quick-menu-item">
+                <span class="quick-icon">📺</span>
+                <span class="quick-text">영상시스템</span>
+            </a>
+            <a href="service.html" class="quick-menu-item">
+                <span class="quick-icon">💡</span>
+                <span class="quick-text">조명시스템</span>
+            </a>
+            <a href="service.html" class="quick-menu-item">
+                <span class="quick-icon">🎭</span>
+                <span class="quick-text">무대설비</span>
+            </a>
+            <a href="contact.html" class="quick-menu-item">
+                <span class="quick-icon">📋</span>
+                <span class="quick-text">견적문의</span>
+            </a>
+            <a href="portfolio.html" class="quick-menu-item">
+                <span class="quick-icon">📁</span>
+                <span class="quick-text">시공사례</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- 회사 소개 섹션 -->
+    <section class="intro-section">
+        <div class="intro-container">
+            <div class="intro-left">
+                <div class="intro-image-box">
+                    <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=600&h=700&fit=crop" alt="음향 시스템">
+                    <div class="intro-stats">
+                        <div class="stat-box">
+                            <span class="stat-num">20+</span>
+                            <span class="stat-txt">Years</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="intro-right">
+                <p class="intro-label">ABOUT US</p>
+                <h2>전문가의 손길로<br>완성되는 사운드</h2>
+                <div class="intro-line"></div>
+                <p class="intro-desc">
+                    개성미디어시스템은 음향, 영상, 조명 분야의 전문 기업입니다.<br>
+                    20년 이상의 경험과 노하우를 바탕으로 교회, 공연장, 학교, 기업 등<br>
+                    다양한 공간에 맞춤형 시스템을 설계하고 시공합니다.
+                </p>
+                <div class="intro-features">
+                    <div class="intro-feature">
+                        <span class="feature-num">116+</span>
+                        <span class="feature-txt">공사완료</span>
+                    </div>
+                    <div class="intro-feature">
+                        <span class="feature-num">24+</span>
+                        <span class="feature-txt">고객사</span>
+                    </div>
+                    <div class="intro-feature">
+                        <span class="feature-num">94%</span>
+                        <span class="feature-txt">만족도</span>
+                    </div>
+                </div>
+                <a href="about.html" class="intro-btn">회사소개 보기</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 서비스 소개 섹션 -->
+    <section class="home-service-section">
+        <div class="home-service-container">
+            <div class="home-service-left">
+                <p class="service-label">SERVICE</p>
+                <h2>시공/설치 서비스</h2>
+                <p class="service-desc">개성미디어시스템은 음향, 영상, 조명, 무대설비 분야에서<br>최적의 솔루션을 제공합니다.</p>
+                <a href="service.html" class="service-link">서비스 자세히 보기 →</a>
+            </div>
+            <div class="home-service-right">
+                <ul class="service-list-simple">
+                    <li>
+                        <span class="service-num">01</span>
+                        <span class="service-name">음향 시스템</span>
+                    </li>
+                    <li>
+                        <span class="service-num">02</span>
+                        <span class="service-name">영상 시스템</span>
+                    </li>
+                    <li>
+                        <span class="service-num">03</span>
+                        <span class="service-name">조명 시스템</span>
+                    </li>
+                    <li>
+                        <span class="service-num">04</span>
+                        <span class="service-name">무대 설비</span>
+                    </li>
+                    <li>
+                        <span class="service-num">05</span>
+                        <span class="service-name">방송 시스템</span>
+                    </li>
+                    <li>
+                        <span class="service-num">06</span>
+                        <span class="service-name">유지보수</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 실적 통계 배너 -->
+    <section class="stats-banner">
+        <div class="stats-banner-container">
+            <div class="stats-banner-item">
+                <span class="stats-number">20+</span>
+                <span class="stats-label">Years Experience</span>
+                <span class="stats-desc">업력</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-banner-item">
+                <span class="stats-number">500+</span>
+                <span class="stats-label">Projects</span>
+                <span class="stats-desc">시공실적</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-banner-item">
+                <span class="stats-number">300+</span>
+                <span class="stats-label">Clients</span>
+                <span class="stats-desc">고객사</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-banner-item">
+                <span class="stats-number">98%</span>
+                <span class="stats-label">Satisfaction</span>
+                <span class="stats-desc">만족도</span>
+            </div>
+            <div class="stats-divider"></div>
+            <div class="stats-banner-item">
+                <span class="stats-number">24H</span>
+                <span class="stats-label">Support</span>
+                <span class="stats-desc">A/S 지원</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 시공 프로세스 -->
+    <section class="process-section">
+        <div class="process-container">
+            <div class="section-header">
+                <span class="section-tag">PROCESS</span>
+                <h2 class="section-title-left">시공 프로세스</h2>
+                <p class="section-subtitle">체계적인 프로세스로 완벽한 시공을 약속합니다</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h4>상담 및 현장조사</h4>
+                        <p>고객 요구사항 파악 및 현장 실측</p>
+                    </div>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h4>설계 및 견적</h4>
+                        <p>맞춤형 시스템 설계 및 상세 견적</p>
+                    </div>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h4>계약 및 발주</h4>
+                        <p>계약 체결 및 장비 발주</p>
+                    </div>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h4>시공 및 설치</h4>
+                        <p>전문 기술진의 시공 및 설치</p>
+                    </div>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">05</div>
+                    <div class="step-content">
+                        <h4>테스트 및 교육</h4>
+                        <p>시스템 테스트 및 운영 교육</p>
+                    </div>
+                </div>
+                <div class="process-arrow">→</div>
+                <div class="process-step">
+                    <div class="step-number">06</div>
+                    <div class="step-content">
+                        <h4>A/S 및 유지보수</h4>
+                        <p>지속적인 관리 및 기술 지원</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 최근 프로젝트 섹션 -->
+    <section class="recent-project-section">
+        <h2 class="section-title">최근 프로젝트</h2>
+        <div class="recent-project-grid">
+            <div class="recent-project-item">
+                <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&h=400&fit=crop" alt="프로젝트 1">
+                <div class="recent-project-info">
+                    <h3>서울 아트센터</h3>
+                    <p>음향 시스템 구축</p>
+                </div>
+            </div>
+            <div class="recent-project-item">
+                <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?w=600&h=400&fit=crop" alt="프로젝트 2">
+                <div class="recent-project-info">
+                    <h3>은혜교회</h3>
+                    <p>음향 및 영상 시스템</p>
+                </div>
+            </div>
+            <div class="recent-project-item">
+                <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&h=400&fit=crop" alt="프로젝트 3">
+                <div class="recent-project-info">
+                    <h3>부산 콘서트홀</h3>
+                    <p>조명 시스템 구축</p>
+                </div>
+            </div>
+        </div>
+        <div class="section-more">
+            <a href="portfolio.html" class="more-btn">더 많은 프로젝트 보기</a>
+        </div>
+    </section>
+
+    <!-- 공지사항 & 게시판 미리보기 -->
+    <section class="board-preview-section">
+        <div class="board-preview-container">
+            <!-- 공지사항 -->
+            <div class="board-preview-box">
+                <div class="board-preview-header">
+                    <h3>공지사항</h3>
+                    <a href="notice-board.html" class="more-link">+ 더보기</a>
+                </div>
+                <ul class="board-preview-list">
+                    <li>
+                        <a href="notice-board.html">
+                            <span class="preview-badge">공지</span>
+                            <span class="preview-title">2024년 연말 휴무 안내</span>
+                            <span class="preview-date">12-23</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="notice-board.html">
+                            <span class="preview-badge">공지</span>
+                            <span class="preview-title">홈페이지 리뉴얼 오픈 안내</span>
+                            <span class="preview-date">12-15</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="notice-board.html">
+                            <span class="preview-badge">공지</span>
+                            <span class="preview-title">신규 음향 장비 입고 안내</span>
+                            <span class="preview-date">12-10</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="notice-board.html">
+                            <span class="preview-title">겨울철 장비 관리 안내</span>
+                            <span class="preview-date">12-05</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- 자유게시판 -->
+            <div class="board-preview-box">
+                <div class="board-preview-header">
+                    <h3>자유게시판</h3>
+                    <a href="free-board.html" class="more-link">+ 더보기</a>
+                </div>
+                <ul class="board-preview-list">
+                    <li>
+                        <a href="free-board.html">
+                            <span class="preview-title">음향 장비 추천 부탁드립니다</span>
+                            <span class="preview-comment">[1]</span>
+                            <span class="preview-date">12-20</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="free-board.html">
+                            <span class="preview-title">개성미디어시스템 시공 후기입니다</span>
+                            <span class="preview-date">12-18</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="free-board.html">
+                            <span class="preview-title">믹서 사용법 질문이요</span>
+                            <span class="preview-date">12-15</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="free-board.html">
+                            <span class="preview-title">교회 음향 시스템 구축 문의</span>
+                            <span class="preview-date">12-12</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Q&A -->
+            <div class="board-preview-box">
+                <div class="board-preview-header">
+                    <h3>질문게시판</h3>
+                    <a href="qna-board.html" class="more-link">+ 더보기</a>
+                </div>
+                <ul class="board-preview-list">
+                    <li>
+                        <a href="qna-board.html">
+                            <span class="preview-category">[음향]</span>
+                            <span class="preview-title">스피커 하울링 해결 방법</span>
+                            <span class="preview-answered">답변완료</span>
+                            <span class="preview-date">12-22</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="qna-board.html">
+                            <span class="preview-category">[영상]</span>
+                            <span class="preview-title">LED 전광판 해상도 문의</span>
+                            <span class="preview-date">12-20</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="qna-board.html">
+                            <span class="preview-category">[조명]</span>
+                            <span class="preview-title">DMX 컨트롤러 연결 방법</span>
+                            <span class="preview-date">12-19</span>
+                        </a>
+                    </li>
+                    <li>
+                        <a href="qna-board.html">
+                            <span class="preview-category">[음향]</span>
+                            <span class="preview-title">무선마이크 주파수 간섭</span>
+                            <span class="preview-answered">답변완료</span>
+                            <span class="preview-date">12-17</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- 파트너 브랜드 -->
+    <section class="partner-section">
+        <div class="partner-container">
+            <div class="section-header-center">
+                <span class="section-tag">PARTNERS</span>
+                <h2>주요 취급 브랜드</h2>
+            </div>
+            <div class="partner-logos">
+                <div class="partner-logo">JBL Professional</div>
+                <div class="partner-logo">Yamaha</div>
+                <div class="partner-logo">Shure</div>
+                <div class="partner-logo">Sennheiser</div>
+                <div class="partner-logo">QSC</div>
+                <div class="partner-logo">Allen & Heath</div>
+                <div class="partner-logo">Bose</div>
+                <div class="partner-logo">Martin Audio</div>
+                <div class="partner-logo">Electro-Voice</div>
+                <div class="partner-logo">Crown</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 하단 정보 섹션 -->
+    <section class="bottom-info-section">
+        <div class="bottom-info-container">
+            <!-- 왼쪽: 고객센터 -->
+            <div class="contact-banner">
+                <div class="contact-banner-inner">
+                    <div class="contact-tel">
+                        <p class="contact-label">고객센터</p>
+                        <p class="contact-number">02-888-1060</p>
+                    </div>
+                    <div class="contact-time">
+                        <p>평일 09:00 - 18:00</p>
+                        <p>점심 12:00 - 13:00</p>
+                    </div>
+                    <a href="contact.html" class="contact-btn">견적문의</a>
+                </div>
+            </div>
+
+            <!-- 오른쪽: 취급품목 + 접수현황 -->
+            <div class="bottom-info-right">
+                <!-- 취급품목 -->
+                <div class="product-list-box">
+                    <h4>취급품목</h4>
+                    <div class="product-tags">
+                        <span>라이브음향</span>
+                        <span>기업/회의실</span>
+                        <span>스포츠시설</span>
+                        <span>방송시스템</span>
+                        <span>온라인시스템</span>
+                        <span>영상시스템</span>
+                    </div>
+                </div>
+
+                <!-- 접수현황 -->
+                <div class="inquiry-list-box">
+                    <h4>최근 문의</h4>
+                    <table class="inquiry-table">
+                        <tr>
+                            <td class="inquiry-status">접수</td>
+                            <td class="inquiry-text">음향장비 1일 대여 견적 문의</td>
+                            <td class="inquiry-date">12-23</td>
+                        </tr>
+                        <tr>
+                            <td class="inquiry-status">접수</td>
+                            <td class="inquiry-text">믹서 도색및 모디파이 비용문의</td>
+                            <td class="inquiry-date">12-21</td>
+                        </tr>
+                        <tr>
+                            <td class="inquiry-status">접수</td>
+                            <td class="inquiry-text">커스텀 마이크 문의</td>
+                            <td class="inquiry-date">12-17</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 문의 유도 섹션 -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>프로젝트를 시작할 준비가 되셨나요?</h2>
+            <p>전문 상담을 통해 최적의 솔루션을 제안해 드립니다</p>
+            <a href="contact.html" class="cta-btn">무료 상담 신청</a>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>GSM 개성미디어시스템</h3>
+                <p>주소: 서울특별시 강남구 테헤란로 123</p>
+                <p>전화: 02-1234-5678</p>
+                <p>이메일: info@gsm.co.kr</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 개성미디어시스템. All rights reserved.</p>
+                <p class="admin-link"><a href="admin.html">관리자</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 공지사항 플로팅 -->
+    <div class="notice-floating" id="noticeFloating">
+        <div class="notice-floating-header">
+            <span>공지사항</span>
+            <button class="notice-floating-close" onclick="closeNoticeFloating()">&times;</button>
+        </div>
+        <div class="notice-floating-content">
+            <img src="notice.png" alt="공지사항">
+        </div>
+        <div class="notice-floating-footer">
+            <label class="notice-today-check">
+                <input type="checkbox" id="noticeToday" onchange="setTodayClose()">
+                <span>오늘 하루 보지 않기</span>
+            </label>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        // 공지사항 플로팅
+        function checkNoticeFloating() {
+            const today = new Date().toDateString();
+            const lastClosed = localStorage.getItem('noticeFloatingClosed');
+            
+            if (lastClosed !== today) {
+                document.getElementById('noticeFloating').classList.add('active');
+            }
+        }
+
+        function closeNoticeFloating() {
+            document.getElementById('noticeFloating').classList.remove('active');
+            const checkbox = document.getElementById('noticeToday');
+            if (checkbox.checked) {
+                const today = new Date().toDateString();
+                localStorage.setItem('noticeFloatingClosed', today);
+            }
+        }
+
+        function setTodayClose() {
+            // 체크박스 상태만 변경
+        }
+
+        // 페이지 로드 시 공지 확인
+        window.addEventListener('load', function() {
+            setTimeout(checkNoticeFloating, 300);
+        });
+    </script>
+</body>
+</html>

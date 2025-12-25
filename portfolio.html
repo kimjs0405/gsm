@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>포트폴리오 - 개성미디어시스템</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-top">
+            <div class="header-container">
+                <div class="header-contact">
+                    <span class="header-contact-text">방송설비, 시공문의</span>
+                    <span class="header-contact-tel">02-888-1060</span>
+                </div>
+
+                <a href="index.html" class="logo">
+                    <span class="logo-short">GSM</span>
+                    <span class="logo-full">GSM 개성미디어시스템</span>
+                </a>
+                
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item"><a href="index.html">홈</a></li>
+                        <li class="nav-item"><a href="about.html">소개</a></li>
+                        <li class="nav-item"><a href="service.html">서비스</a></li>
+                        <li class="nav-item"><a href="portfolio.html">포트폴리오</a></li>
+                        <li class="nav-item"><a href="free-board.html">커뮤니티</a></li>
+                        <li class="nav-item"><a href="contact.html">문의</a></li>
+                    </ul>
+                </nav>
+
+                <button class="menu-toggle" aria-label="메뉴 열기">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+        
+        <!-- 메가 메뉴 -->
+        <div class="mega-menu">
+            <div class="mega-menu-container">
+                <div class="mega-menu-column">
+                    <h3>홈</h3>
+                    <ul>
+                        <li><a href="index.html">메인 페이지</a></li>
+                        <li><a href="#">새소식</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>소개</h3>
+                    <ul>
+                        <li><a href="about.html">회사 소개</a></li>
+                        <li><a href="#">연혁</a></li>
+                        <li><a href="#">오시는 길</a></li>
+                        <li><a href="#">인사말</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>서비스</h3>
+                    <ul>
+                        <li><a href="service.html">음향 시스템</a></li>
+                        <li><a href="#">영상 시스템</a></li>
+                        <li><a href="#">조명 시스템</a></li>
+                        <li><a href="#">무대 설비</a></li>
+                        <li><a href="#">컨설팅</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>포트폴리오</h3>
+                    <ul>
+                        <li><a href="portfolio.html">교회</a></li>
+                        <li><a href="#">공연장</a></li>
+                        <li><a href="#">학교</a></li>
+                        <li><a href="#">기업</a></li>
+                        <li><a href="#">기타</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>커뮤니티</h3>
+                    <ul>
+                        <li><a href="free-board.html">자유게시판</a></li>
+                        <li><a href="qna-board.html">질문게시판</a></li>
+                        <li><a href="notice-board.html">공지사항</a></li>
+                    </ul>
+                </div>
+                <div class="mega-menu-column">
+                    <h3>문의</h3>
+                    <ul>
+                        <li><a href="contact.html">견적문의</a></li>
+                        <li><a href="#">자주 묻는 질문</a></li>
+                        <li><a href="#">1:1 문의</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 페이지 히어로 -->
+    <section class="portfolio-hero">
+        <div class="portfolio-hero-content">
+            <p class="hero-label">PORTFOLIO</p>
+            <h1>시공 사례</h1>
+            <p class="hero-desc">개성미디어시스템이 완성한 프로젝트들</p>
+        </div>
+    </section>
+
+    <!-- 포트폴리오 필터 -->
+    <section class="portfolio-page-section">
+        <div class="portfolio-page-container">
+            <div class="portfolio-filter-new">
+                <button class="filter-btn-new active" data-filter="all">전체</button>
+                <button class="filter-btn-new" data-filter="church">교회</button>
+                <button class="filter-btn-new" data-filter="concert">공연장</button>
+                <button class="filter-btn-new" data-filter="school">학교</button>
+                <button class="filter-btn-new" data-filter="corporate">기업</button>
+            </div>
+
+            <div class="portfolio-grid-new">
+                <div class="portfolio-item-new" data-category="concert">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=600&h=400&fit=crop" alt="공연장 1">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">공연장</span>
+                        <h3>서울 아트센터</h3>
+                        <p>음향 시스템 구축</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="church">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1438232992991-995b7058bbb3?w=600&h=400&fit=crop" alt="교회 1">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">교회</span>
+                        <h3>은혜교회</h3>
+                        <p>음향 및 영상 시스템</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="concert">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&h=400&fit=crop" alt="공연장 2">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">공연장</span>
+                        <h3>부산 콘서트홀</h3>
+                        <p>조명 시스템 구축</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="church">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1548625149-fc4a29cf7092?w=600&h=400&fit=crop" alt="교회 2">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">교회</span>
+                        <h3>사랑의교회</h3>
+                        <p>전체 AV 시스템</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="school">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1510936111840-65e151ad71bb?w=600&h=400&fit=crop" alt="학교 1">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">학교</span>
+                        <h3>서울대학교 강당</h3>
+                        <p>음향 시스템 업그레이드</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="corporate">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&h=400&fit=crop" alt="기업 1">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">기업</span>
+                        <h3>삼성전자 컨벤션홀</h3>
+                        <p>영상 시스템 구축</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="church">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1545296664-39db56ad6870?w=600&h=400&fit=crop" alt="교회 3">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">교회</span>
+                        <h3>새생명교회</h3>
+                        <p>LED 영상 시스템</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="corporate">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop" alt="기업 2">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">기업</span>
+                        <h3>LG 사이언스파크</h3>
+                        <p>회의실 AV 시스템</p>
+                    </div>
+                </div>
+                <div class="portfolio-item-new" data-category="concert">
+                    <div class="portfolio-img">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&h=400&fit=crop" alt="공연장 4">
+                    </div>
+                    <div class="portfolio-info-new">
+                        <span class="portfolio-category">공연장</span>
+                        <h3>인천 아트플랫폼</h3>
+                        <p>조명 및 음향 시스템</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 푸터 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-info">
+                <h3>GSM 개성미디어시스템</h3>
+                <p>주소: 서울특별시 강남구 테헤란로 123</p>
+                <p>전화: 02-888-1060</p>
+                <p>이메일: info@gsm.co.kr</p>
+            </div>
+            <div class="footer-copyright">
+                <p>&copy; 2024 개성미디어시스템. All rights reserved.</p>
+                <p class="admin-link"><a href="admin.html">관리자</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
